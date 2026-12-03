@@ -71,6 +71,17 @@ bot is the only signer of its account: the API never places or cancels orders, o
 `beezee` (those routes answer HTTP 400 `beezee trades only inside its bot container`), and it opens no
 websocket for a `beezee` account. It only reads balances over REST.
 
+### Bot image and chain version
+
+The bot image must match the chain version the bot trades on:
+
+- Chain v8.3.0 or later: `ghcr.io/bze-alphateam/hummingbot:b8e5a9cd` or newer (the commit this API pins
+  in `environment.yml`).
+- Chain v8.2.0: `ghcr.io/bze-alphateam/hummingbot:4a77cfe5` is the last image that works.
+
+After the v8.3.0 upgrade, pass `image: "ghcr.io/bze-alphateam/hummingbot:b8e5a9cd"` (or a newer `<sha8>`)
+when deploying bots. The `bze-latest` default also works once it points at that commit or a later one.
+
 ### One profile per bot
 
 Create a credentials profile named after the bot, holding only `beezee`:
