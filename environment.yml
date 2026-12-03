@@ -22,7 +22,7 @@ dependencies:
   - pip:
       # BZE fork: hummingbot is built from our fork (it carries the beezee connector),
       # pinned to a commit of its bze branch. Bumping the connector = a PR bumping this sha.
-      - hummingbot @ git+https://github.com/bze-alphateam/hummingbot@5773c669c33b414946f4f407e0eb5887d4342db3
+      - hummingbot @ git+https://github.com/bze-alphateam/hummingbot@b8e5a9cdd85f579a2040b81c3e8c79ccf6465e83
       - geckoterminal-py>=0.3.1
       - msgpack>=1.0.5
       - flake8
